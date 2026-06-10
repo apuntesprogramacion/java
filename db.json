@@ -1,0 +1,60 @@
+{
+  "videojuegos": [
+    {
+      "id": 1,
+      "nombre": "The Legend of Zelda: Breath of the Wild",
+      "empresa": "Nintendo",
+      "descripcion": "Juego de aventura en mundo abierto",
+      "plataformas": ["Nintendo Switch", "Wii U"],
+      "generos": ["Aventura", "Acción", "Mundo abierto"],
+      "desarrolladores": [
+        {
+          "nombre": "Nintendo EPD",
+          "pais": "Japón"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "nombre": "Minecraft",
+      "empresa": "Mojang Studios",
+      "descripcion": "Juego de construcción y supervivencia",
+      "plataformas": ["PC", "PlayStation", "Xbox", "Nintendo Switch", "Móvil"],
+      "generos": ["Supervivencia", "Sandbox", "Creativo"],
+      "desarrolladores": [
+        {
+          "nombre": "Mojang Studios",
+          "pais": "Suecia"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "nombre": "FIFA 24",
+      "empresa": "EA Sports",
+      "descripcion": "Juego deportivo basado en fútbol",
+      "plataformas": ["PC", "PlayStation 5", "Xbox Series X/S"],
+      "generos": ["Deportes", "Simulación"],
+      "desarrolladores": [
+        {
+          "nombre": "EA Vancouver",
+          "pais": "Canadá"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "nombre": "Hollow Knight",
+      "empresa": "Team Cherry",
+      "descripcion": "Juego de exploración y plataformas",
+      "plataformas": ["PC", "Nintendo Switch", "PlayStation", "Xbox"],
+      "generos": ["Metroidvania", "Plataformas", "Acción"],
+      "desarrolladores": [
+        {
+          "nombre": "Team Cherry",
+          "pais": "Australia"
+        }
+      ]
+    }
+  ]
+}
